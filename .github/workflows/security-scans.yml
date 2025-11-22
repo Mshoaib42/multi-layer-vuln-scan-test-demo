@@ -1,0 +1,95 @@
+name: Multi-Layer Security Scans
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  security-scans:
+    runs-on: ubuntu-latest
+
+    env:
+      IMAGE_NAME: multilayer-demo:ci-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install pip-audit
+        run: |
+          python -m pip install --upgrade pip
+          pip install pip-audit
+
+      - name: Run pip-audit on requirements.txt
+        if: hashFiles('requirements.txt') != ''
+        run: |
+          mkdir -p reports
+          pip-audit -r requirements.txt -f json -o reports/pip_audit_report.json || true
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build Docker image
+        if: hashFiles('Dockerfile') != ''
+        run: |
+          docker build -t $IMAGE_NAME .
+
+      - name: Install Trivy
+        run: |
+          VERSION=$(curl -s https://api.github.com/repos/aquasecurity/trivy/releases/latest | grep '"tag_name":' | sed -E 's/.*"([^"]+)".*/\1/')
+          curl -sL https://github.com/aquasecurity/trivy/releases/download/${VERSION}/trivy_${VERSION#v}_Linux-64bit.tar.gz | tar -xz
+          sudo mv trivy /usr/local/bin/
+          sudo chmod +x /usr/local/bin/trivy
+          trivy --version
+
+      - name: Scan Docker image with Trivy (HIGH/CRITICAL)
+        if: hashFiles('Dockerfile') != ''
+        run: |
+          mkdir -p reports
+          trivy image --severity HIGH,CRITICAL --format json \
+            -o reports/trivy_image_report.json $IMAGE_NAME || true
+
+      - name: Install Syft
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/anchore/syft/main/install.sh \
+            | sudo sh -s -- -b /usr/local/bin
+          syft version
+
+      - name: Install Grype
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/anchore/grype/main/install.sh \
+            | sudo sh -s -- -b /usr/local/bin
+          grype version
+
+      - name: Generate SBOM for source directory
+        run: |
+          mkdir -p reports
+          syft dir:. -o cyclonedx-json=reports/sbom_local.json
+
+      - name: Scan source SBOM with Grype
+        run: |
+          grype sbom:reports/sbom_local.json -o json > reports/grype_sbom_local_report.json || true
+
+      - name: Generate SBOM for Docker image
+        if: hashFiles('Dockerfile') != ''
+        run: |
+          syft docker:$IMAGE_NAME -o cyclonedx-json=reports/sbom_image.json
+
+      - name: Scan image SBOM with Grype
+        if: hashFiles('Dockerfile') != ''
+        run: |
+          grype sbom:reports/sbom_image.json -o json > reports/grype_image_report.json || true
+
+      - name: Upload security reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: security-reports
+          path: reports/
+
