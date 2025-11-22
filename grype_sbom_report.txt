@@ -1,0 +1,6 @@
+NAME        INSTALLED  FIXED IN  TYPE    VULNERABILITY        SEVERITY  EPSS           RISK   
+setuptools  59.6.0     65.5.1    python  GHSA-r9hx-vwmv-q579  High      7.8% (91st)    5.8    
+setuptools  59.6.0     70.0.0    python  GHSA-cx63-2mw6-8hw5  High      1.5% (79th)    1.2    
+requests    2.31.0     2.32.0    python  GHSA-9wx4-h78v-vm56  Medium    0.2% (32nd)    < 0.1  
+setuptools  59.6.0     78.1.1    python  GHSA-5rjg-fvgr-3xxf  High      < 0.1% (21st)  < 0.1  
+requests    2.31.0     2.32.4    python  GHSA-9hjg-9r4m-mvj7  Medium    < 0.1% (21st)  < 0.1

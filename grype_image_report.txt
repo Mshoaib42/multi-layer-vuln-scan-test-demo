@@ -1,0 +1,276 @@
+NAME                       INSTALLED                     FIXED IN  TYPE    VULNERABILITY        SEVERITY    EPSS           RISK   
+setuptools                 59.6.0                        65.5.1    python  GHSA-r9hx-vwmv-q579  High        7.8% (91st)    5.8    
+login                      1:4.8.1-2ubuntu2.2                      deb     CVE-2024-56433       Low         5.5% (89th)    1.6    
+passwd                     1:4.8.1-2ubuntu2.2                      deb     CVE-2024-56433       Low         5.5% (89th)    1.6    
+setuptools                 59.6.0                        70.0.0    python  GHSA-cx63-2mw6-8hw5  High        1.5% (79th)    1.2    
+wheel                      0.37.1                        0.38.1    python  GHSA-qwmp-2cf2-g9g6  High        1.5% (79th)    1.2    
+patch                      2.7.6-7build2                           deb     CVE-2018-6952        Negligible  17.8% (94th)   0.9    
+libtasn1-6                 4.18.0-4ubuntu0.1                       deb     CVE-2021-46848       Low         2.6% (84th)    0.8    
+cpp-11                     11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-3826        Low         2.2% (82nd)    0.6    
+g++-11                     11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-3826        Low         2.2% (82nd)    0.6    
+gcc-11                     11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-3826        Low         2.2% (82nd)    0.6    
+gcc-11-base                11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-3826        Low         2.2% (82nd)    0.6    
+libasan6                   11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-3826        Low         2.2% (82nd)    0.6    
+libgcc-11-dev              11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-3826        Low         2.2% (82nd)    0.6    
+libstdc++-11-dev           11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-3826        Low         2.2% (82nd)    0.6    
+libtsan0                   11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-3826        Low         2.2% (82nd)    0.6    
+libsystemd0                249.11-0ubuntu3.17                      deb     CVE-2023-7008        Low         1.2% (77th)    0.4    
+libudev1                   249.11-0ubuntu3.17                      deb     CVE-2023-7008        Low         1.2% (77th)    0.4    
+libgcrypt20                1.9.4-3ubuntu3                          deb     CVE-2024-2236        Low         0.8% (72nd)    0.2    
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-1147        Medium      0.5% (62nd)    0.2    
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-1147        Medium      0.5% (62nd)    0.2    
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-1147        Medium      0.5% (62nd)    0.2    
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-1147        Medium      0.5% (62nd)    0.2    
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-1147        Medium      0.5% (62nd)    0.2    
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-1147        Medium      0.5% (62nd)    0.2    
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-1148        Medium      0.5% (62nd)    0.2    
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-1148        Medium      0.5% (62nd)    0.2    
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-1148        Medium      0.5% (62nd)    0.2    
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-1148        Medium      0.5% (62nd)    0.2    
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-1148        Medium      0.5% (62nd)    0.2    
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-1148        Medium      0.5% (62nd)    0.2    
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-1180        Medium      0.4% (56th)    0.2    
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-1180        Medium      0.4% (56th)    0.2    
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-1180        Medium      0.4% (56th)    0.2    
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-1180        Medium      0.4% (56th)    0.2    
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-1180        Medium      0.4% (56th)    0.2    
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-1180        Medium      0.4% (56th)    0.2    
+libssl3                    3.0.2-0ubuntu1.20                       deb     CVE-2024-41996       Low         0.6% (65th)    0.2    
+openssl                    3.0.2-0ubuntu1.20                       deb     CVE-2024-41996       Low         0.6% (65th)    0.2    
+libzstd1                   1.4.8+dfsg-3build1                      deb     CVE-2022-4899        Low         0.5% (64th)    0.2    
+libncurses6                6.3-2ubuntu0.1                          deb     CVE-2023-50495       Low         0.4% (60th)    0.1    
+libncursesw6               6.3-2ubuntu0.1                          deb     CVE-2023-50495       Low         0.4% (60th)    0.1    
+libtinfo6                  6.3-2ubuntu0.1                          deb     CVE-2023-50495       Low         0.4% (60th)    0.1    
+ncurses-base               6.3-2ubuntu0.1                          deb     CVE-2023-50495       Low         0.4% (60th)    0.1    
+ncurses-bin                6.3-2ubuntu0.1                          deb     CVE-2023-50495       Low         0.4% (60th)    0.1    
+libpcre2-8-0               10.39-3ubuntu0.1                        deb     CVE-2022-41409       Low         0.3% (53rd)    0.1    
+requests                   2.31.0                        2.32.0    python  GHSA-9wx4-h78v-vm56  Medium      0.2% (32nd)    < 0.1  
+python3-pip                22.0.2+dfsg-1ubuntu0.7                  deb     CVE-2024-35195       Medium      0.2% (32nd)    < 0.1  
+python3-pip-whl            22.0.2+dfsg-1ubuntu0.7                  deb     CVE-2024-35195       Medium      0.2% (32nd)    < 0.1  
+libjpeg-turbo8             2.1.2-0ubuntu1                          deb     CVE-2018-10126       Low         0.3% (47th)    < 0.1  
+pip                        22.0.2                        23.3      python  GHSA-mq26-g339-26xf  Medium      0.1% (29th)    < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2017-13716       Low         0.2% (43rd)    < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2017-13716       Low         0.2% (43rd)    < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2017-13716       Low         0.2% (43rd)    < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2017-13716       Low         0.2% (43rd)    < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2017-13716       Low         0.2% (43rd)    < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2017-13716       Low         0.2% (43rd)    < 0.1  
+login                      1:4.8.1-2ubuntu2.2                      deb     CVE-2023-29383       Low         0.2% (42nd)    < 0.1  
+passwd                     1:4.8.1-2ubuntu2.2                      deb     CVE-2023-29383       Low         0.2% (42nd)    < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-1150        Low         0.2% (41st)    < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-1151        Low         0.2% (41st)    < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-1152        Low         0.2% (41st)    < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-1150        Low         0.2% (41st)    < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-1151        Low         0.2% (41st)    < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-1152        Low         0.2% (41st)    < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-1150        Low         0.2% (41st)    < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-1151        Low         0.2% (41st)    < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-1152        Low         0.2% (41st)    < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-1150        Low         0.2% (41st)    < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-1151        Low         0.2% (41st)    < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-1152        Low         0.2% (41st)    < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-1150        Low         0.2% (41st)    < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-1151        Low         0.2% (41st)    < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-1152        Low         0.2% (41st)    < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-1150        Low         0.2% (41st)    < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-1151        Low         0.2% (41st)    < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-1152        Low         0.2% (41st)    < 0.1  
+setuptools                 59.6.0                        78.1.1    python  GHSA-5rjg-fvgr-3xxf  High        < 0.1% (21st)  < 0.1  
+libexpat1                  2.4.7-1ubuntu0.6                        deb     CVE-2025-59375       Medium      0.1% (26th)    < 0.1  
+libexpat1-dev              2.4.7-1ubuntu0.6                        deb     CVE-2025-59375       Medium      0.1% (26th)    < 0.1  
+curl                       7.81.0-1ubuntu1.21                      deb     CVE-2025-0167        Low         0.2% (32nd)    < 0.1  
+libcurl4                   7.81.0-1ubuntu1.21                      deb     CVE-2025-0167        Low         0.2% (32nd)    < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2019-1010204     Low         0.2% (32nd)    < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2019-1010204     Low         0.2% (32nd)    < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2019-1010204     Low         0.2% (32nd)    < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2019-1010204     Low         0.2% (32nd)    < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2019-1010204     Low         0.2% (32nd)    < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2019-1010204     Low         0.2% (32nd)    < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+cpp-11                     11.4.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+g++-11                     11.4.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+gcc-11                     11.4.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+gcc-11-base                11.4.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+gcc-12-base                12.3.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libasan6                   11.4.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libatomic1                 12.3.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libcc1-0                   12.3.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libgcc-11-dev              11.4.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libgcc-s1                  12.3.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libgomp1                   12.3.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libitm1                    12.3.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+liblsan0                   12.3.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libquadmath0               12.3.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libstdc++-11-dev           11.4.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libstdc++6                 12.3.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libtsan0                   11.4.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+libubsan1                  12.3.0-1ubuntu1~22.04.2                 deb     CVE-2022-27943       Low         0.2% (32nd)    < 0.1  
+requests                   2.31.0                        2.32.4    python  GHSA-9hjg-9r4m-mvj7  Medium      < 0.1% (21st)  < 0.1  
+python3-pip                22.0.2+dfsg-1ubuntu0.7                  deb     CVE-2025-47273       Medium      < 0.1% (21st)  < 0.1  
+python3-pip-whl            22.0.2+dfsg-1ubuntu0.7                  deb     CVE-2025-47273       Medium      < 0.1% (21st)  < 0.1  
+cpp-11                     11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-46195       Low         0.1% (28th)    < 0.1  
+g++-11                     11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-46195       Low         0.1% (28th)    < 0.1  
+gcc-11                     11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-46195       Low         0.1% (28th)    < 0.1  
+gcc-11-base                11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-46195       Low         0.1% (28th)    < 0.1  
+libasan6                   11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-46195       Low         0.1% (28th)    < 0.1  
+libgcc-11-dev              11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-46195       Low         0.1% (28th)    < 0.1  
+libstdc++-11-dev           11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-46195       Low         0.1% (28th)    < 0.1  
+libtsan0                   11.4.0-1ubuntu1~22.04.2                 deb     CVE-2021-46195       Low         0.1% (28th)    < 0.1  
+libpython3.10              3.10.12-1~22.04.11                      deb     CVE-2025-8291        Medium      < 0.1% (19th)  < 0.1  
+libpython3.10-dev          3.10.12-1~22.04.11                      deb     CVE-2025-8291        Medium      < 0.1% (19th)  < 0.1  
+libpython3.10-minimal      3.10.12-1~22.04.11                      deb     CVE-2025-8291        Medium      < 0.1% (19th)  < 0.1  
+libpython3.10-stdlib       3.10.12-1~22.04.11                      deb     CVE-2025-8291        Medium      < 0.1% (19th)  < 0.1  
+python3.10                 3.10.12-1~22.04.11                      deb     CVE-2025-8291        Medium      < 0.1% (19th)  < 0.1  
+python3.10-dev             3.10.12-1~22.04.11                      deb     CVE-2025-8291        Medium      < 0.1% (19th)  < 0.1  
+python3.10-minimal         3.10.12-1~22.04.11                      deb     CVE-2025-8291        Medium      < 0.1% (19th)  < 0.1  
+python3.10-venv            3.10.12-1~22.04.11                      deb     CVE-2025-8291        Medium      < 0.1% (19th)  < 0.1  
+libxml2                    2.9.13+dfsg-1ubuntu0.10                 deb     CVE-2025-12863       Medium      < 0.1% (16th)  < 0.1  
+tar                        1.34+dfsg-1ubuntu0.1.22.04.2            deb     CVE-2025-45582       Medium      < 0.1% (15th)  < 0.1  
+pip                        22.0.2                        25.3      python  GHSA-4xh5-x5gv-qwph  Medium      < 0.1% (13th)  < 0.1  
+python3-pip                22.0.2+dfsg-1ubuntu0.7                  deb     CVE-2025-8869        Medium      < 0.1% (13th)  < 0.1  
+python3-pip-whl            22.0.2+dfsg-1ubuntu0.7                  deb     CVE-2025-8869        Medium      < 0.1% (13th)  < 0.1  
+coreutils                  8.32-4.1ubuntu1.2                       deb     CVE-2016-2781        Low         < 0.1% (20th)  < 0.1  
+dirmngr                    2.2.27-3ubuntu2.4                       deb     CVE-2022-3219        Low         < 0.1% (19th)  < 0.1  
+gnupg                      2.2.27-3ubuntu2.4                       deb     CVE-2022-3219        Low         < 0.1% (19th)  < 0.1  
+gnupg-l10n                 2.2.27-3ubuntu2.4                       deb     CVE-2022-3219        Low         < 0.1% (19th)  < 0.1  
+gnupg-utils                2.2.27-3ubuntu2.4                       deb     CVE-2022-3219        Low         < 0.1% (19th)  < 0.1  
+gpg                        2.2.27-3ubuntu2.4                       deb     CVE-2022-3219        Low         < 0.1% (19th)  < 0.1  
+gpg-agent                  2.2.27-3ubuntu2.4                       deb     CVE-2022-3219        Low         < 0.1% (19th)  < 0.1  
+gpg-wks-client             2.2.27-3ubuntu2.4                       deb     CVE-2022-3219        Low         < 0.1% (19th)  < 0.1  
+gpg-wks-server             2.2.27-3ubuntu2.4                       deb     CVE-2022-3219        Low         < 0.1% (19th)  < 0.1  
+gpgconf                    2.2.27-3ubuntu2.4                       deb     CVE-2022-3219        Low         < 0.1% (19th)  < 0.1  
+gpgsm                      2.2.27-3ubuntu2.4                       deb     CVE-2022-3219        Low         < 0.1% (19th)  < 0.1  
+gpgv                       2.2.27-3ubuntu2.4                       deb     CVE-2022-3219        Low         < 0.1% (19th)  < 0.1  
+curl                       7.81.0-1ubuntu1.21                      deb     CVE-2025-9086        Low         < 0.1% (19th)  < 0.1  
+libcurl4                   7.81.0-1ubuntu1.21                      deb     CVE-2025-9086        Low         < 0.1% (19th)  < 0.1  
+libssl3                    3.0.2-0ubuntu1.20                       deb     CVE-2025-27587       Low         < 0.1% (16th)  < 0.1  
+openssl                    3.0.2-0ubuntu1.20                       deb     CVE-2025-27587       Low         < 0.1% (16th)  < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-5245        Medium      < 0.1% (5th)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-5245        Medium      < 0.1% (5th)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-5245        Medium      < 0.1% (5th)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-5245        Medium      < 0.1% (5th)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-5245        Medium      < 0.1% (5th)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-5245        Medium      < 0.1% (5th)   < 0.1  
+libssh-4                   0.9.6-2ubuntu0.22.04.5                  deb     CVE-2025-8277        Low         < 0.1% (13th)  < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-5244        Medium      < 0.1% (5th)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-5244        Medium      < 0.1% (5th)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-5244        Medium      < 0.1% (5th)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-5244        Medium      < 0.1% (5th)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-5244        Medium      < 0.1% (5th)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-5244        Medium      < 0.1% (5th)   < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-3198        Medium      < 0.1% (5th)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-3198        Medium      < 0.1% (5th)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-3198        Medium      < 0.1% (5th)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-3198        Medium      < 0.1% (5th)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-3198        Medium      < 0.1% (5th)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-3198        Medium      < 0.1% (5th)   < 0.1  
+libpcre3                   2:8.39-13ubuntu0.22.04.1                deb     CVE-2017-11164       Negligible  0.3% (47th)    < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-11081       Medium      < 0.1% (3rd)   < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-11412       Medium      < 0.1% (3rd)   < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-11413       Medium      < 0.1% (3rd)   < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-11414       Medium      < 0.1% (3rd)   < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-11494       Medium      < 0.1% (3rd)   < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-11495       Medium      < 0.1% (3rd)   < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-11840       Medium      < 0.1% (3rd)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-11081       Medium      < 0.1% (3rd)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-11412       Medium      < 0.1% (3rd)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-11413       Medium      < 0.1% (3rd)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-11414       Medium      < 0.1% (3rd)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-11494       Medium      < 0.1% (3rd)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-11495       Medium      < 0.1% (3rd)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-11840       Medium      < 0.1% (3rd)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-11081       Medium      < 0.1% (3rd)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-11412       Medium      < 0.1% (3rd)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-11413       Medium      < 0.1% (3rd)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-11414       Medium      < 0.1% (3rd)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-11494       Medium      < 0.1% (3rd)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-11495       Medium      < 0.1% (3rd)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-11840       Medium      < 0.1% (3rd)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-11081       Medium      < 0.1% (3rd)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-11412       Medium      < 0.1% (3rd)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-11413       Medium      < 0.1% (3rd)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-11414       Medium      < 0.1% (3rd)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-11494       Medium      < 0.1% (3rd)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-11495       Medium      < 0.1% (3rd)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-11840       Medium      < 0.1% (3rd)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-11081       Medium      < 0.1% (3rd)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-11412       Medium      < 0.1% (3rd)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-11413       Medium      < 0.1% (3rd)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-11414       Medium      < 0.1% (3rd)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-11494       Medium      < 0.1% (3rd)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-11495       Medium      < 0.1% (3rd)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-11840       Medium      < 0.1% (3rd)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-11081       Medium      < 0.1% (3rd)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-11412       Medium      < 0.1% (3rd)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-11413       Medium      < 0.1% (3rd)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-11414       Medium      < 0.1% (3rd)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-11494       Medium      < 0.1% (3rd)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-11495       Medium      < 0.1% (3rd)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-11840       Medium      < 0.1% (3rd)   < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-11083       Medium      < 0.1% (3rd)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-11083       Medium      < 0.1% (3rd)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-11083       Medium      < 0.1% (3rd)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-11083       Medium      < 0.1% (3rd)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-11083       Medium      < 0.1% (3rd)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-11083       Medium      < 0.1% (3rd)   < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-8225        Medium      < 0.1% (2nd)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-8225        Medium      < 0.1% (2nd)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-8225        Medium      < 0.1% (2nd)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-8225        Medium      < 0.1% (2nd)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-8225        Medium      < 0.1% (2nd)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-8225        Medium      < 0.1% (2nd)   < 0.1  
+libarchive13               3.6.0-1ubuntu1.5                        deb     CVE-2025-5918        Low         < 0.1% (6th)   < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-7545        Medium      < 0.1% (2nd)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-7545        Medium      < 0.1% (2nd)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-7545        Medium      < 0.1% (2nd)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-7545        Medium      < 0.1% (2nd)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-7545        Medium      < 0.1% (2nd)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-7545        Medium      < 0.1% (2nd)   < 0.1  
+libpam-modules             1.4.0-11ubuntu2.6                       deb     CVE-2025-8941        Medium      < 0.1% (2nd)   < 0.1  
+libpam-modules-bin         1.4.0-11ubuntu2.6                       deb     CVE-2025-8941        Medium      < 0.1% (2nd)   < 0.1  
+libpam-runtime             1.4.0-11ubuntu2.6                       deb     CVE-2025-8941        Medium      < 0.1% (2nd)   < 0.1  
+libpam0g                   1.4.0-11ubuntu2.6                       deb     CVE-2025-8941        Medium      < 0.1% (2nd)   < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-11082       Medium      < 0.1% (2nd)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-11082       Medium      < 0.1% (2nd)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-11082       Medium      < 0.1% (2nd)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-11082       Medium      < 0.1% (2nd)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-11082       Medium      < 0.1% (2nd)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-11082       Medium      < 0.1% (2nd)   < 0.1  
+coreutils                  8.32-4.1ubuntu1.2                       deb     CVE-2025-5278        Low         < 0.1% (5th)   < 0.1  
+libicu70                   70.1-2                                  deb     CVE-2025-5222        Low         < 0.1% (4th)   < 0.1  
+libpython3.10              3.10.12-1~22.04.11                      deb     CVE-2025-6075        Medium      < 0.1% (1st)   < 0.1  
+libpython3.10-dev          3.10.12-1~22.04.11                      deb     CVE-2025-6075        Medium      < 0.1% (1st)   < 0.1  
+libpython3.10-minimal      3.10.12-1~22.04.11                      deb     CVE-2025-6075        Medium      < 0.1% (1st)   < 0.1  
+libpython3.10-stdlib       3.10.12-1~22.04.11                      deb     CVE-2025-6075        Medium      < 0.1% (1st)   < 0.1  
+python3.10                 3.10.12-1~22.04.11                      deb     CVE-2025-6075        Medium      < 0.1% (1st)   < 0.1  
+python3.10-dev             3.10.12-1~22.04.11                      deb     CVE-2025-6075        Medium      < 0.1% (1st)   < 0.1  
+python3.10-minimal         3.10.12-1~22.04.11                      deb     CVE-2025-6075        Medium      < 0.1% (1st)   < 0.1  
+python3.10-venv            3.10.12-1~22.04.11                      deb     CVE-2025-6075        Medium      < 0.1% (1st)   < 0.1  
+patch                      2.7.6-7build2                           deb     CVE-2019-20633       Negligible  0.2% (32nd)    < 0.1  
+libncurses6                6.3-2ubuntu0.1                          deb     CVE-2025-6141        Low         < 0.1% (3rd)   < 0.1  
+libncursesw6               6.3-2ubuntu0.1                          deb     CVE-2025-6141        Low         < 0.1% (3rd)   < 0.1  
+libtinfo6                  6.3-2ubuntu0.1                          deb     CVE-2025-6141        Low         < 0.1% (3rd)   < 0.1  
+ncurses-base               6.3-2ubuntu0.1                          deb     CVE-2025-6141        Low         < 0.1% (3rd)   < 0.1  
+ncurses-bin                6.3-2ubuntu0.1                          deb     CVE-2025-6141        Low         < 0.1% (3rd)   < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2025-11839       Medium      < 0.1% (1st)   < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2025-11839       Medium      < 0.1% (1st)   < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2025-11839       Medium      < 0.1% (1st)   < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2025-11839       Medium      < 0.1% (1st)   < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2025-11839       Medium      < 0.1% (1st)   < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2025-11839       Medium      < 0.1% (1st)   < 0.1  
+patch                      2.7.6-7build2                           deb     CVE-2021-45261       Negligible  0.1% (28th)    < 0.1  
+binutils                   2.38-4ubuntu2.10                        deb     CVE-2022-48064       Negligible  < 0.1% (21st)  < 0.1  
+binutils-common            2.38-4ubuntu2.10                        deb     CVE-2022-48064       Negligible  < 0.1% (21st)  < 0.1  
+binutils-x86-64-linux-gnu  2.38-4ubuntu2.10                        deb     CVE-2022-48064       Negligible  < 0.1% (21st)  < 0.1  
+libbinutils                2.38-4ubuntu2.10                        deb     CVE-2022-48064       Negligible  < 0.1% (21st)  < 0.1  
+libctf-nobfd0              2.38-4ubuntu2.10                        deb     CVE-2022-48064       Negligible  < 0.1% (21st)  < 0.1  
+libctf0                    2.38-4ubuntu2.10                        deb     CVE-2022-48064       Negligible  < 0.1% (21st)  < 0.1  
+libxml2                    2.9.13+dfsg-1ubuntu0.10                 deb     CVE-2025-8732        Low         < 0.1% (0th)   < 0.1  
+cmake                      3.22.1-1ubuntu1.22.04.2                 deb     CVE-2025-9301        Negligible  < 0.1% (2nd)   < 0.1  
+cmake-data                 3.22.1-1ubuntu1.22.04.2                 deb     CVE-2025-9301        Negligible  < 0.1% (2nd)   < 0.1  
+libarchive13               3.6.0-1ubuntu1.5                        deb     CVE-2025-60753       Negligible  < 0.1% (2nd)   < 0.1
